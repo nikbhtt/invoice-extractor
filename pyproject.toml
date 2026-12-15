@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "invoicex"
+version = "0.1.0"
+description = "Turn PDF invoices into checked, structured data: line items, GST/VAT, totals and duplicate detection."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["pdfplumber>=0.11"]
+
+[project.optional-dependencies]
+api = ["fastapi>=0.110", "python-multipart>=0.0.9"]
+samples = ["reportlab>=4.0"]
+dev = ["pytest>=8", "fastapi>=0.110", "python-multipart>=0.0.9", "httpx>=0.27", "reportlab>=4.0"]
+
+[project.scripts]
+invoicex = "invoicex.cli:main"
+
+[tool.setuptools]
+packages = ["invoicex"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]
