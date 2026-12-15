@@ -1,0 +1,19 @@
+Kestrel Office Supplies LLP
+TAX INVOICE
+
+Invoice No: KOS/2026/0419
+Invoice Date: 02/12/2026
+Due Date: 17/12/2026
+
+Bill To:
+Northwind Retail Pvt Ltd
+
+Description    Qty    Unit Price    Amount
+A4 copier paper (box)    10    Rs.450.00    Rs.4,950.00
+Toner cartridge 85A    2    Rs.2,350.00    Rs.4,700.00
+
+Subtotal    Rs.9,650.00
+CGST @ 9%    Rs.868.50
+SGST @ 9%    Rs.868.50
+Grand Total    Rs.11,387.00
+All amounts in INR

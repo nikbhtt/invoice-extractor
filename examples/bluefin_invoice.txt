@@ -1,0 +1,18 @@
+Bluefin Analytics Inc.
+INVOICE
+
+Invoice #: BA-10077
+Date of Issue: Dec 3, 2026
+Due Date: Jan 2, 2027
+
+Bill To:
+Northwind Retail Pvt Ltd
+
+Description    Qty    Unit Price    Amount
+Dashboard build (hours)    12    $85.00    $1,020.00
+Data source connector    1    $400.00    $400.00
+
+Subtotal    $1,420.00
+Sales Tax @ 8.25%    $117.15
+Amount Due    $1,537.15
+All amounts in USD
