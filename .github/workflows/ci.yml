@@ -1,0 +1,25 @@
+name: CI
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: pip install -e ".[dev]"
+      - run: pytest -q
+      - name: Extract the sample invoices
+        run: |
+          python -m invoicex.samples examples/invoices
+          python -m invoicex examples/invoices --json out.json --csv lines.csv
+          test "$(python -c 'import json;print(sum(d["ok"] for d in json.load(open("out.json"))))')" = "1"
+      - name: Bad invoices must fail the gate
+        run: |
+          if python -m invoicex examples/invoices --fail-on-error; then echo "expected failure"; exit 1; fi
